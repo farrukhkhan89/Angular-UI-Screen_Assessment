@@ -1,1 +1,35 @@
-<p>recent-patients works!</p>
+<mat-card class="patients-card">
+
+    <h3>
+
+        Viimeisimmät potilaat
+
+    </h3>
+
+    <mat-form-field appearance="outline" class="w-full mt-4">
+
+        <input
+            matInput
+            placeholder="Etsi potilaan nimi..." />
+
+        <mat-icon matSuffix>
+
+            search
+
+        </mat-icon>
+
+    </mat-form-field>
+
+    @for (patient of patients; track patient) {
+
+  <div class="patient-row">
+
+    <mat-icon>chevron_right</mat-icon>
+
+    <span>{{ patient }}</span>
+
+  </div>
+
+}
+
+</mat-card>

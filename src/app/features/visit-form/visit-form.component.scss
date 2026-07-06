@@ -1,0 +1,62 @@
+:host {
+  display: block;
+}
+
+.visit-card {
+  width: 760px;
+  padding: 22px;
+  border-radius: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doctor {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.hospital {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.date {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+}
+
+.field label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.radio-group {
+  display: flex;
+  gap: 22px;
+  margin-top: 10px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 30px;
+}

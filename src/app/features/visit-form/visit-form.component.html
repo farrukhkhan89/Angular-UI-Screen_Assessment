@@ -1,0 +1,272 @@
+<div class="min-h-screen bg-[#F5F7FB] py-10 flex justify-center">
+
+    <mat-card class="visit-card">
+
+        <!-- HEADER -->
+
+        <div class="header">
+
+            <div>
+
+                <div class="doctor">
+
+                    Tuomas Veikko Kerola
+
+                </div>
+
+                <div class="hospital">
+
+                    Helsingin Sairaala, Kardiologian osasto
+
+                </div>
+
+            </div>
+
+            <div class="date">
+
+                29/10/2024 14:49
+
+                <mat-icon>edit</mat-icon>
+
+            </div>
+
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <form
+            class="mt-6"
+            [formGroup]="visitForm">
+
+            <!-- PATIENT NAME -->
+
+            <div class="field">
+
+                <label>Potilaan koko nimi:</label>
+
+                <mat-form-field appearance="outline">
+
+                    <input
+                        matInput
+                        formControlName="patientName">
+
+                </mat-form-field>
+
+            </div>
+
+            <!-- TWO COLUMNS -->
+
+            <div class="grid grid-cols-2 gap-5">
+
+                <div class="field">
+
+                    <label>Syntymäaika:</label>
+
+                    <mat-form-field appearance="outline">
+
+                        <input
+                            matInput
+                            formControlName="birthDate">
+
+                    </mat-form-field>
+
+                </div>
+
+                <div class="field">
+
+                    <label>Potilastunnus:</label>
+
+                    <mat-form-field appearance="outline">
+
+                        <input
+                            matInput
+                            formControlName="patientId">
+
+                    </mat-form-field>
+
+                </div>
+
+            </div>
+
+            <mat-divider class="my-4"></mat-divider>
+
+            <!-- VISIT TYPE -->
+
+            <div class="field">
+
+                <label>Tapahtuman tyyppi:</label>
+
+                <mat-form-field appearance="outline">
+
+                    <mat-icon matPrefix>
+
+                        search
+
+                    </mat-icon>
+
+                    <input
+                        matInput
+                        placeholder="Tapahtuman tyyppi..."
+                        formControlName="visitType">
+
+                    <mat-icon matSuffix>
+
+                        keyboard_voice
+
+                    </mat-icon>
+
+                </mat-form-field>
+
+            </div>
+
+            <!-- REASON -->
+
+            <div class="field">
+
+                <label>Käynnin syyt:</label>
+
+                <mat-form-field appearance="outline">
+
+                    <input
+                        matInput
+                        placeholder="Käynnin syyt..."
+                        formControlName="visitReason">
+
+                    <mat-icon matSuffix>
+
+                        keyboard_voice
+
+                    </mat-icon>
+
+                </mat-form-field>
+
+            </div>
+
+            <!-- STATUS -->
+
+            <div class="field">
+
+                <label>Tila:</label>
+
+                <mat-radio-group
+                    class="radio-group"
+                    formControlName="status">
+
+                    <mat-radio-button value="draft">
+
+                        Luonnos
+
+                    </mat-radio-button>
+
+                    <mat-radio-button value="ready">
+
+                        Valmis
+
+                    </mat-radio-button>
+
+                    <mat-radio-button value="approved">
+
+                        Hyväksytty
+
+                    </mat-radio-button>
+
+                </mat-radio-group>
+
+            </div>
+
+            <mat-divider class="my-4"></mat-divider>
+
+            <!-- DOCTOR -->
+
+            <div class="grid grid-cols-2 gap-5">
+
+                <div class="field">
+
+                    <label>Lääkäri:</label>
+
+                    <mat-form-field appearance="outline">
+
+                        <input
+                            matInput
+                            readonly
+                            formControlName="doctor">
+
+                    </mat-form-field>
+
+                </div>
+
+                <div class="field">
+
+                    <label>Vastaanottoaika ja päivämäärä:</label>
+
+                    <mat-form-field appearance="outline">
+
+                        <input
+                            matInput
+                            formControlName="appointmentDate">
+
+                        <mat-icon matSuffix>
+
+                            edit
+
+                        </mat-icon>
+
+                    </mat-form-field>
+
+                </div>
+
+            </div>
+
+            <!-- NOTES -->
+
+            <div class="field">
+
+                <label>Lisähuomiot:</label>
+
+                <mat-form-field appearance="outline">
+
+                    <textarea
+                        rows="4"
+                        matInput
+                        formControlName="notes">
+
+                    </textarea>
+
+                    <mat-icon matSuffix>
+
+                        keyboard_voice
+
+                    </mat-icon>
+
+                </mat-form-field>
+
+            </div>
+
+            <!-- BUTTONS -->
+
+            <div class="buttons">
+
+                <button
+                    mat-flat-button
+                    color="primary"
+                    (click)="save()">
+
+                    Luo tapahtuma
+
+                </button>
+
+                <button
+                    mat-stroked-button
+                    (click)="close()">
+
+                    Sulje
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </mat-card>
+
+</div>

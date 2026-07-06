@@ -1,1 +1,37 @@
-<p>quick-actions works!</p>
+<mat-card class="quick-card">
+
+    <div class="grid grid-cols-3 gap-6">
+
+        @for(action of actions; track action.title){
+
+        <div class="action">
+
+            <div class="icon-box">
+
+                <mat-icon>{{action.icon}}</mat-icon>
+
+            </div>
+
+            <span>
+
+                {{action.title}}
+
+            </span>
+
+        </div>
+
+        }
+
+        <div class="action">
+
+            <div class="add-box">
+
+                +
+
+            </div>
+
+        </div>
+
+    </div>
+
+</mat-card>
