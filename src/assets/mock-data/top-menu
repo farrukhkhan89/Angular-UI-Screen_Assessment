@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Patient Review",
+    "icon": "badge"
+  },
+  {
+    "title": "Patient Messages",
+    "icon": "mail",
+    "badge": 3
+  },
+  {
+    "title": "Doctor Messages",
+    "icon": "chat"
+  },
+  {
+    "title": "Working Hours",
+    "icon": "schedule"
+  },
+  {
+    "title": "Calendar",
+    "icon": "calendar_today"
+  },
+  {
+    "title": "Settings",
+    "icon": "settings"
+  },
+  {
+    "title": "Health Portal",
+    "icon": "folder_shared"
+  }
+]

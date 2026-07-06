@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Sick Leave",
+    "icon": "description"
+  },
+  {
+    "title": "Lab Request",
+    "icon": "science"
+  },
+  {
+    "title": "Certificates",
+    "icon": "assignment"
+  },
+  {
+    "title": "Prescription",
+    "icon": "medication"
+  },
+  {
+    "title": "Imaging",
+    "icon": "image"
+  },
+  {
+    "title": "Medication List",
+    "icon": "inventory"
+  },
+  {
+    "title": "Add New",
+    "icon": "add"
+  }
+]

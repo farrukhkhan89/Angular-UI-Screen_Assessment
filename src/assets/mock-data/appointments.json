@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "time": "09:00 AM",
+    "patientName": "Juha Lahtinen",
+    "patientId": "240545-123Y",
+    "appointmentType": "Remote Appointment",
+    "message": "Hello doctor, thank you for accepting the appointment. I need help regarding symptoms that started last week.",
+    "actions": [
+      "Open Remote Appointment",
+      "Open Patient",
+      "Messages"
+    ],
+    "expanded": true
+  },
+  {
+    "id": 2,
+    "time": "09:45 AM",
+    "patientName": "Kaarina Mäkinen",
+    "patientId": "210637-963A",
+    "appointmentType": "Remote Appointment",
+    "actions": [
+      "Open Remote Appointment",
+      "Open Patient",
+      "Messages"
+    ]
+  },
+  {
+    "id": 3,
+    "time": "10:30 AM",
+    "patientName": "Antti Virtanen",
+    "patientId": "060526-741B",
+    "appointmentType": "Clinic Visit",
+    "actions": [
+      "Start Appointment",
+      "Open Patient",
+      "Messages"
+    ]
+  },
+  {
+    "id": 4,
+    "time": "11:15 AM",
+    "patientName": "Mari Hiltunen",
+    "patientId": "060526-741B",
+    "appointmentType": "Phone Consultation",
+    "actions": [
+      "Open Appointment",
+      "Open Patient",
+      "Messages"
+    ]
+  },
+  {
+    "id": 5,
+    "time": "01:00 PM",
+    "patientName": "Petri Niemi",
+    "patientId": "060526-741B",
+    "appointmentType": "Consultation",
+    "actions": [
+      "Open Appointment",
+      "Open Patient",
+      "Messages"
+    ]
+  }
+]
